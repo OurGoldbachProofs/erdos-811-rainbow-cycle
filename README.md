@@ -1,6 +1,15 @@
 # Erdős #811 的彩虹六环问题 · Rainbow six-cycles
 
-**2026 年 12 月 14 日 08:45:46（北京时间）**，[@woainiaki13](https://github.com/woainiaki13) 提交的 [Lean 证明](Conjectures/Erdos/P811V2.lean) 经主仓核验后[合入 PR #10880](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10880)。这是本题在主仓首次通过并合入的记录。下列文献对照截至当日，尚未确认全球首证优先权。
+**上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/555dbd733cae9d68b1e7a3f973b1db120729a4dd/lean/Conjectures/Erdos/P811V2.lean) · [本仓 Lean 入口](Conjectures/Erdos/P811V2.lean)
+
+**上游首杀时间　2026-12-14 08:45:46（北京时间，UTC+8）**
+
+[@woainiaki13](https://github.com/woainiaki13) 的证明首次通过上游任务 `L-erdos-p811-v2` 的核验并合入 `main`。首杀时间按 GitHub 记录的首次合入时刻计算。全球首证优先权尚未确认。
+
+| 上游事件 | 北京时间（UTC+8） | 证据 |
+|---|---|---|
+| 生成验收提交（Git 作者时间） | 2026-12-14 08:45:35 | [`555dbd733c`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/555dbd733cae9d68b1e7a3f973b1db120729a4dd) |
+| 首次合入主分支 | **2026-12-14 08:45:46** | [PR #10880](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10880) |
 
 [![Lean proof and axioms](https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle/actions/workflows/lean.yml/badge.svg)](https://github.com/OurGoldbachProofs/erdos-811-rainbow-cycle/actions/runs/49195301727) · [主仓验收](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/555dbd733cae9d68b1e7a3f973b1db120729a4dd) · [公理检查](Audit.lean)
 
